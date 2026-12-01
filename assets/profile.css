@@ -1,4 +1,21 @@
 /* Profile sections with a quiet, light canvas for the learning keywords. */
+#honors .project-link:disabled {
+    appearance: none;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid currentColor;
+    padding: 0 0 2px;
+    font-family: inherit;
+    line-height: inherit;
+    color: #717171;
+}
+
+.certificate-status {
+    margin-inline-start: 8px;
+    color: #717171;
+    font-size: 0.8rem;
+}
+
 #background,
 #skills {
     width: calc(100% - 48px);
